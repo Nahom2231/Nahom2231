@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Nahom Befekadu - Full-Stack Software Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021">
+        <animate attributeName="stop-color" values="#0b1021;#111936;#0d152a;#0b1021" dur="12s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#141b33">
+        <animate attributeName="stop-color" values="#141b33;#1a2448;#131e3a;#141b33" dur="12s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#17213e;#0f172a;#0f172a" dur="12s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0b1021" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#ec4899" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0b1021" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleShine" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="35%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#f8fafc" />
+      <animate attributeName="x1" values="-100%;100%" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;300%" dur="6s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect width="1200" height="320" fill="url(#bgGrad)" />
+    <rect width="1200" height="320" fill="url(#grid)" />
+
+    <!-- Animated Ambient Orbs -->
+    <circle cx="240" cy="80" r="240" fill="url(#orbBlue)">
+      <animate attributeName="cx" values="220;320;220" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="80;130;80" dur="11s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="960" cy="210" r="260" fill="url(#orbPurple)">
+      <animate attributeName="cx" values="980;870;980" dur="15s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="210;150;210" dur="12s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Animated Wave Accent at Bottom -->
+    <path fill="#38bdf8" fill-opacity="0.08">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,272 C240,242 480,302 720,272 C960,242 1080,290 1200,268 L1200,320 L0,320 Z;
+                M0,282 C260,308 500,242 760,278 C980,306 1100,254 1200,278 L1200,320 L0,320 Z;
+                M0,272 C240,242 480,302 720,272 C960,242 1080,290 1200,268 L1200,320 L0,320 Z" />
+    </path>
+    <path fill="#818cf8" fill-opacity="0.07">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,288 C300,312 600,256 900,286 C1050,300 1130,274 1200,284 L1200,320 L0,320 Z;
+                M0,276 C300,252 600,308 900,276 C1050,262 1130,296 1200,276 L1200,320 L0,320 Z;
+                M0,288 C300,312 600,256 900,286 C1050,300 1130,274 1200,284 L1200,320 L0,320 Z" />
+    </path>
+
+    <!-- Top Status Pill -->
+    <g transform="translate(60, 42)">
+      <rect x="0" y="0" width="388" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="18" cy="15" r="5" fill="#34d399">
+        <animate attributeName="r" values="4;6.5;4" dur="2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="1;0.45;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="32" y="19.5" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12" font-weight="600" letter-spacing="0.9">
+        AVAILABLE FOR BACKEND &amp; FULL-STACK SYSTEMS
+      </text>
+    </g>
+
+    <!-- Location Tag -->
+    <g transform="translate(918, 42)">
+      <rect x="0" y="0" width="222" height="30" rx="15" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1" />
+      <text x="111" y="19.5" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="12" font-weight="600" letter-spacing="0.5">
+        Addis Ababa, Ethiopia
+      </text>
+    </g>
+
+    <!-- Main Hero Heading with Shimmering Gradient Motion -->
+    <text x="60" y="134" fill="url(#titleShine)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.8">
+      Hi, I'm Nahom Befekadu
+    </text>
+
+    <!-- Animated Accent Underline -->
+    <rect x="60" y="152" width="160" height="4" rx="2" fill="url(#accentBar)">
+      <animate attributeName="width" values="110;260;110" dur="5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Subtitle -->
+    <text x="60" y="188" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif" font-size="21" font-weight="500">
+      Full-Stack Software Developer • Scalable APIs, Clean Architecture &amp; Modern Web Apps
+    </text>
+
+    <!-- Animated Floating Tech Pills -->
+    <g transform="translate(60, 224)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4s" repeatCount="indefinite" />
+        <rect x="0" y="0" width="142" height="34" rx="8" fill="#172554" stroke="#38bdf8" stroke-opacity="0.55" />
+        <text x="71" y="21.5" text-anchor="middle" fill="#7dd3fc" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700">.NET 10 / C# 13</text>
+      </g>
+
+      <g transform="translate(156, 0)">
+        <animateTransform attributeName="transform" type="translate" values="156,0; 156,4; 156,0" dur="4.4s" repeatCount="indefinite" />
+        <rect x="0" y="0" width="174" height="34" rx="8" fill="#14332a" stroke="#34d399" stroke-opacity="0.55" />
+        <text x="87" y="21.5" text-anchor="middle" fill="#6ee7b7" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700">Java 21 / Spring</text>
+      </g>
+
+      <g transform="translate(344, 0)">
+        <animateTransform attributeName="transform" type="translate" values="344,0; 344,-4; 344,0" dur="4.8s" repeatCount="indefinite" />
+        <rect x="0" y="0" width="166" height="34" rx="8" fill="#2e1065" stroke="#c084fc" stroke-opacity="0.55" />
+        <text x="83" y="21.5" text-anchor="middle" fill="#e9d5ff" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700">Angular &amp; React</text>
+      </g>
+
+      <g transform="translate(524, 0)">
+        <animateTransform attributeName="transform" type="translate" values="524,0; 524,4; 524,0" dur="4.2s" repeatCount="indefinite" />
+        <rect x="0" y="0" width="144" height="34" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-opacity="0.55" />
+        <text x="72" y="21.5" text-anchor="middle" fill="#bfdbfe" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700">TypeScript</text>
+      </g>
+
+      <g transform="translate(682, 0)">
+        <animateTransform attributeName="transform" type="translate" values="682,0; 682,-4; 682,0" dur="4.6s" repeatCount="indefinite" />
+        <rect x="0" y="0" width="136" height="34" rx="8" fill="#132f38" stroke="#2dd4bf" stroke-opacity="0.55" />
+        <text x="68" y="21.5" text-anchor="middle" fill="#99f6e4" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700">Vue / Nuxt</text>
+      </g>
+
+      <g transform="translate(832, 0)">
+        <animateTransform attributeName="transform" type="translate" values="832,0; 832,4; 832,0" dur="5s" repeatCount="indefinite" />
+        <rect x="0" y="0" width="164" height="34" rx="8" fill="#27203a" stroke="#a78bfa" stroke-opacity="0.55" />
+        <text x="82" y="21.5" text-anchor="middle" fill="#ddd6fe" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700">PostgreSQL &amp; CI</text>
+      </g>
+    </g>
+
+    <!-- Subtle Border -->
+    <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#334155" stroke-width="1" />
+  </g>
+</svg>
